@@ -1,19 +1,19 @@
 # Homelab Wiki
 
-Documentación operativa del homelab (`dev/dendritic`): router, servidor de WoW y VPN.
+Operational documentation for this homelab (`dev/dendritic` branch): router, WoW server, and VPN.
 
-## Páginas
+## Pages
 
-- [Cliente de WoW](Cliente-WoW) — instalación en Windows y en NixOS (wonderland)
-- [Cuentas de AzerothCore](Cuentas-AzerothCore) — crear usuarios, dar GM, gestión básica
-- [Perfiles de Headscale](Perfiles-Headscale) — usuarios, tags, pre-auth keys, rutas
+- [WoW Client](WoW-Client) — installing the client on Windows and on NixOS
+- [AzerothCore Accounts](AzerothCore-Accounts) — creating accounts, granting GM, basic management
+- [Headscale Profiles](Headscale-Profiles) — users, tags, pre-auth keys, routes
 
-## Resumen de la infraestructura
+## Infrastructure overview
 
-| Host | Rol | IP |
+| Host | Role | Address |
 |---|---|---|
-| `router` | Router/firewall, WireGuard, Headscale (subnet router), ddclient, dnsmasq | `192.168.1.254` (WAN), `10.0.10.254` (LAN) |
-| `gaming` | Servidor de WoW 3.3.5a (AzerothCore sobre Podman) | `10.0.10.10` |
-| `wonderland` | Escritorio gaming, cliente de WoW vía Wine, nodo Tailscale (admin) | `100.64.0.2` (tailnet) |
+| `router` | Router/firewall, WireGuard, Headscale (subnet router), dynamic DNS, DHCP/DNS | `192.168.1.254` (WAN), `10.0.10.254` (LAN) |
+| `gaming` | WoW 3.3.5a server (AzerothCore on Podman) | `10.0.10.10` |
+| `wonderland` | Gaming desktop, WoW client via Wine, Tailscale node | tailnet |
 
-Todo el config vive en el repo `Nix` (patrón dendritic), rama de integración `dev/dendritic`.
+All configuration lives in this repo (dendritic pattern), integration branch `dev/dendritic`.
